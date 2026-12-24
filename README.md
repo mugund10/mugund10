@@ -8,7 +8,9 @@ Real-time voice, AI agents and the networks that carry them. Mostly in Go.
 
 <picture><source media="(max-width: 600px)" srcset="assets/turn-small.svg"><img src="assets/turn.svg" width="100%" alt="Someone speaks, the model thinks, it answers live."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/lab-small.svg"><img src="assets/lab.svg" width="100%" alt="Machine learning on speech, memory for voice agents, and lock picking for the love of security"></picture>
+### What I work on
+
+<picture><source media="(max-width: 600px)" srcset="assets/lab-small.svg"><img src="assets/lab.svg" width="100%" alt="ML on speech and audio. Memory for voice agents. Infosec, my hobby."></picture>
 
 <picture><source media="(max-width: 600px)" srcset="assets/kit-small.svg"><img src="assets/kit.svg" width="100%" alt="Go, Rust, Python, Dart, Flutter, Julia, WebRTC, SIP, gRPC, WebSocket, Docker, Linux"></picture>
 
