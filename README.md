@@ -2,7 +2,7 @@
 
 <a href="https://mugundhan.dev"><picture><source media="(max-width: 600px)" srcset="assets/bot-hero-small.svg"><img src="assets/bot-hero.svg" width="100%" alt="mugund10"></picture></a>
 
-### I build software you can talk to.
+### I build AI that knows when to shut up.
 
 Real-time voice, AI agents and the networks that carry them. Mostly in Go.
 
