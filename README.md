@@ -16,7 +16,10 @@ Real-time voice, AI agents and the networks that carry them. Mostly in Go.
 
 <picture><source media="(max-width: 600px)" srcset="assets/bot-stack-small.svg"><img src="assets/bot-stack.svg" width="100%" alt="Orchestration: Smart Turn, Barge-in, Tool calling, Agent memory. Audio: Silero VAD, TEN VAD, RNNoise, Opus, ONNX Runtime. Models: Gemini Live, OpenAI Realtime, ElevenLabs, Deepgram. Transport: WebRTC, SIP, MoQ, LiveKit, gRPC, WebSocket. Data and infra: Redis, MongoDB, Qdrant, Docker, Linux. Languages: Go, Python, Rust, Dart, Flutter."></picture>
 
-<a href="https://mugundhan.dev"><img src="assets/bot-site.svg" height="46" alt="mugundhan.dev"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mugund10/"><img src="assets/bot-linkedin.svg" height="46" alt="LinkedIn"></a>
+### Your turn
+
+<a href="https://mugundhan.dev"><picture><source media="(max-width: 600px)" srcset="assets/bot-card-site-small.svg"><img src="assets/bot-card-site.svg" width="49%" alt="Meet my maker: mugundhan.dev"></picture></a>
+<a href="https://www.linkedin.com/in/mugund10/"><picture><source media="(max-width: 600px)" srcset="assets/bot-card-linkedin-small.svg"><img src="assets/bot-card-linkedin.svg" width="49%" alt="Talk to my human: LinkedIn"></picture></a>
 
 <img src="assets/bot-outro.svg" width="100%" alt="10 டிஜிட்">
 
