@@ -18,8 +18,8 @@ Real-time voice, AI agents and the networks that carry them. Mostly in Go.
 
 ### Your turn
 
-<a href="https://mugundhan.dev"><picture><source media="(max-width: 600px)" srcset="assets/bot-card-site-small.svg"><img src="assets/bot-card-site.svg" width="49%" alt="Meet my maker: mugundhan.dev"></picture></a>
-<a href="https://www.linkedin.com/in/mugund10/"><picture><source media="(max-width: 600px)" srcset="assets/bot-card-linkedin-small.svg"><img src="assets/bot-card-linkedin.svg" width="49%" alt="Talk to my human: LinkedIn"></picture></a>
+<a href="https://mugundhan.dev"><picture><source media="(max-width: 600px)" srcset="assets/bot-cta-site-small.svg"><img src="assets/bot-cta-site.svg" width="49%" alt="See what I build: mugundhan.dev"></picture></a>
+<a href="https://www.linkedin.com/in/mugund10/"><picture><source media="(max-width: 600px)" srcset="assets/bot-cta-linkedin-small.svg"><img src="assets/bot-cta-linkedin.svg" width="49%" alt="Let's talk voice AI: LinkedIn"></picture></a>
 
 <img src="assets/bot-outro.svg" width="100%" alt="10 டிஜிட்">
 
